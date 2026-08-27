@@ -1,6 +1,6 @@
 ### Hi there! 👋
 
-I'm a computer science student from Indonesia who started building things for fun at 13 and never really stopped.
+I'm a computer science student from Indonesia who started building things for fun and never really stopped.
 
 These days I spend most of my time building web apps, but I’m also exploring system design, backend engineering, and lower level concepts just to understand what’s happening under the hood.
 

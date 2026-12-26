@@ -23,4 +23,4 @@ These are the languages I use most often. I've worked with others too but they'r
   <li>Lua</li>
 </ul>
 
-That's a little about me. There's more on my <a href="https://devandra.dev">website</a> if you're curious!
+That's a little about me. There's more on my website if you're curious!

@@ -23,10 +23,4 @@ These are the languages I use most often. I've worked with others too but they'r
   <li>Lua</li>
 </ul>
 
-<h3>Projects</h2>
-If you're bored and want to check out some cool things I made, I recommend these:
-<ul>
-  <li><a href="https://mifajunior.com">MIFA Junior</a>: Freelance project I did, basically it's a management platform for youth football academy, serving 100+ students</li>
-  <li>More coming soon! I do have some but honestly they're not worth mentioning...</li>
-</ul>
-<a href="https://devandra.dev">portofolio & resume</a>
+That's a little about me. There's more on my <a href="https://devandra.dev">website</a> if you're curious!

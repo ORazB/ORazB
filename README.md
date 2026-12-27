@@ -6,12 +6,6 @@ Most of my work has been around web applications, but recently I've gradually be
 
 I enjoy exploring unfamiliar concepts, building things to understand them, and learning from people who approach engineering problems in interesting ways.
 
-Also,
-<div align="center">
-  <img src="https://pbs.twimg.com/media/FusU7NXaUAAwfqF?format=jpg&name=large" width="50%"/>
-  <p> <b>Honkai: Star Rail</b> <br> My favorite game and one of the things I turn to when I need to take a break from everything else. </p>
-</div>
-
 <h3>Languages</h3>
 These are the languages I use most often. I've worked with others too but they're not worth mentioning since I rarely use them or even only used them once.
 <br><br>
